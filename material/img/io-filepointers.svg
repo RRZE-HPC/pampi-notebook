@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" width="780" height="330" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52514e"/>
+    </marker>
+    <marker id="arr-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d97a1e"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/>
+    </marker>
+    <pattern id="pad" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#fcfcfb"/><line x1="0" y1="0" x2="0" y2="6" stroke="#e4e3df" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="780" height="330" rx="12" fill="#fcfcfb"/>
+  <text x="40" y="40" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="bold">individual file pointers</text>
+  <text x="40" y="57" font-size="11.5" fill="#52514e" text-anchor="start">one per process, in its own view</text>
+  <text x="40" y="104" font-size="11.5" fill="#52514e" text-anchor="start">interleaved views</text>
+  <text x="40" y="120" font-size="11.5" fill="#52514e" text-anchor="start">of rank 0 and rank 1</text>
+  <rect x="250" y="92" width="38" height="26" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="269.0" y="109.5" font-size="11.5" fill="#0b0b0b" text-anchor="middle">0</text>
+  <rect x="290" y="92" width="38" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="309.0" y="109.5" font-size="11.5" fill="#0b0b0b" text-anchor="middle">0</text>
+  <rect x="330" y="92" width="38" height="26" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="349.0" y="109.5" font-size="11.5" fill="#0b0b0b" text-anchor="middle">1</text>
+  <rect x="370" y="92" width="38" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="389.0" y="109.5" font-size="11.5" fill="#0b0b0b" text-anchor="middle">1</text>
+  <rect x="410" y="92" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="429.0" y="109.5" font-size="11.5" fill="#52514e" text-anchor="middle">2</text>
+  <rect x="450" y="92" width="38" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="469.0" y="109.5" font-size="11.5" fill="#0b0b0b" text-anchor="middle">2</text>
+  <rect x="490" y="92" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="509.0" y="109.5" font-size="11.5" fill="#52514e" text-anchor="middle">3</text>
+  <rect x="530" y="92" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="549.0" y="109.5" font-size="11.5" fill="#52514e" text-anchor="middle">3</text>
+  <rect x="570" y="92" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="589.0" y="109.5" font-size="11.5" fill="#52514e" text-anchor="middle">4</text>
+  <rect x="610" y="92" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="629.0" y="109.5" font-size="11.5" fill="#52514e" text-anchor="middle">4</text>
+  <rect x="650" y="92" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="669.0" y="109.5" font-size="11.5" fill="#52514e" text-anchor="middle">5</text>
+  <rect x="690" y="92" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="709.0" y="109.5" font-size="11.5" fill="#52514e" text-anchor="middle">5</text>
+  <line x1="409.0" y1="58" x2="409.0" y2="89" stroke="#d97a1e" stroke-width="1.6" marker-end="url(#arr-o)"/>
+  <text x="415.0" y="66" font-size="11.5" fill="#d97a1e" text-anchor="start">rank 0: offset 2 (after reading 2 ints)</text>
+  <line x1="529.0" y1="152" x2="529.0" y2="121" stroke="#2a78d6" stroke-width="1.6" marker-end="url(#arr-b)"/>
+  <text x="535.0" y="148" font-size="11.5" fill="#2a78d6" text-anchor="start">rank 1: offset 3 (after reading 3 ints)</text>
+  <text x="40" y="198" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="bold">shared file pointer</text>
+  <text x="40" y="215" font-size="11.5" fill="#52514e" text-anchor="start">one per opened file, same view on all processes</text>
+  <text x="40" y="262" font-size="11.5" fill="#52514e" text-anchor="start">records written with</text>
+  <text x="40" y="278" font-size="11.5" fill="#52514e" text-anchor="start" font-family="Menlo, Consolas, monospace">MPI_File_write_shared</text>
+  <rect x="250" y="250" width="38" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="269.0" y="267.5" font-size="11.5" fill="#0b0b0b" text-anchor="middle">0</text>
+  <rect x="290" y="250" width="38" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="309.0" y="267.5" font-size="11.5" fill="#0b0b0b" text-anchor="middle">1</text>
+  <path d="M250,282 v6 H328 v-6" fill="none" stroke="#52514e" stroke-width="1.2"/>
+  <text x="289.0" y="304" font-size="11" fill="#52514e" text-anchor="middle">1st call: rank 1</text>
+  <rect x="330" y="250" width="38" height="26" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="349.0" y="267.5" font-size="11.5" fill="#0b0b0b" text-anchor="middle">2</text>
+  <rect x="370" y="250" width="38" height="26" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="389.0" y="267.5" font-size="11.5" fill="#0b0b0b" text-anchor="middle">3</text>
+  <rect x="410" y="250" width="38" height="26" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="429.0" y="267.5" font-size="11.5" fill="#0b0b0b" text-anchor="middle">4</text>
+  <path d="M330,282 v6 H448 v-6" fill="none" stroke="#52514e" stroke-width="1.2"/>
+  <text x="389.0" y="304" font-size="11" fill="#52514e" text-anchor="middle">2nd: rank 0</text>
+  <rect x="450" y="250" width="38" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="469.0" y="267.5" font-size="11.5" fill="#0b0b0b" text-anchor="middle">5</text>
+  <path d="M450,282 v6 H488 v-6" fill="none" stroke="#52514e" stroke-width="1.2"/>
+  <text x="469.0" y="304" font-size="11" fill="#52514e" text-anchor="middle">3rd: rank 1</text>
+  <rect x="490" y="250" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <text x="509.0" y="267.5" font-size="11.5" fill="#52514e" text-anchor="middle">6</text>
+  <rect x="530" y="250" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <text x="549.0" y="267.5" font-size="11.5" fill="#52514e" text-anchor="middle">7</text>
+  <rect x="570" y="250" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <text x="589.0" y="267.5" font-size="11.5" fill="#52514e" text-anchor="middle">8</text>
+  <rect x="610" y="250" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <text x="629.0" y="267.5" font-size="11.5" fill="#52514e" text-anchor="middle">9</text>
+  <rect x="650" y="250" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <text x="669.0" y="267.5" font-size="11.5" fill="#52514e" text-anchor="middle">10</text>
+  <rect x="690" y="250" width="38" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <text x="709.0" y="267.5" font-size="11.5" fill="#52514e" text-anchor="middle">11</text>
+  <line x1="489.0" y1="220" x2="489.0" y2="247" stroke="#0b0b0b" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="495.0" y="228" font-size="11.5" fill="#0b0b0b" text-anchor="start">shared pointer: offset 6, for all processes</text>
+</svg>

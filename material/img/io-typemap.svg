@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 362" width="780" height="362" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52514e"/>
+    </marker>
+    <marker id="arr-bad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c8372d"/>
+    </marker>
+  </defs>
+  <rect width="780" height="362" rx="12" fill="#fcfcfb"/>
+  <text x="40" y="38" font-size="12" fill="#52514e">filetype (type map: type, displacement in bytes)</text>
+  <text x="440" y="38" font-size="12" fill="#52514e">where the ints of the stream go, in order 1, 2, 3</text>
+  <text x="465.0" y="62" font-size="11" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">-4</text>
+  <text x="517.0" y="62" font-size="11" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">0</text>
+  <text x="569.0" y="62" font-size="11" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">4</text>
+  <text x="621.0" y="62" font-size="11" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">8</text>
+  <text x="673.0" y="62" font-size="11" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">12</text>
+  <text x="704" y="62" font-size="11" fill="#52514e" font-family="Menlo, Consolas, monospace">byte</text>
+  <line x1="491" y1="70" x2="491" y2="332" stroke="#52514e" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="491" y="348" font-size="11" fill="#52514e" text-anchor="middle">start of the filetype</text>
+  <text x="40" y="104" font-size="15" fill="#2e8540" font-weight="bold">✓</text>
+  <text x="60" y="104" font-size="12.5" fill="#0b0b0b" font-weight="bold">increasing, with a hole</text>
+  <text x="60" y="122" font-size="12" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">{(int,0), (int,8), (int,12)}</text>
+  <rect x="544" y="92" width="50" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <rect x="492" y="92" width="50" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="517.0" y="109.5" font-size="12" fill="#0b0b0b" text-anchor="middle">1</text>
+  <rect x="596" y="92" width="50" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="621.0" y="109.5" font-size="12" fill="#0b0b0b" text-anchor="middle">2</text>
+  <rect x="648" y="92" width="50" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="673.0" y="109.5" font-size="12" fill="#0b0b0b" text-anchor="middle">3</text>
+  <path d="M523.0,120 C529.0,132 609.0,132 615.0,121" fill="none" stroke="#52514e" stroke-width="1.2" marker-end="url(#arr)"/>
+  <path d="M627.0,120 C633.0,132 661.0,132 667.0,121" fill="none" stroke="#52514e" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="40" y="168" font-size="15" fill="#2e8540" font-weight="bold">✓</text>
+  <text x="60" y="168" font-size="12.5" fill="#0b0b0b" font-weight="bold">non-decreasing: equal displacements</text>
+  <text x="60" y="186" font-size="12" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">{(int,0), (int,4), (int,4)}</text>
+  <text x="60" y="203" font-size="11.5" fill="#52514e">the same int twice — for reading only</text>
+  <rect x="596" y="156" width="50" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <rect x="648" y="156" width="50" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <rect x="492" y="156" width="50" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="517.0" y="173.5" font-size="12" fill="#0b0b0b" text-anchor="middle">1</text>
+  <rect x="544" y="156" width="50" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="569.0" y="173.5" font-size="12" fill="#0b0b0b" text-anchor="middle">2, 3</text>
+  <path d="M523.0,184 C529.0,196 557.0,196 563.0,185" fill="none" stroke="#52514e" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="40" y="232" font-size="15" fill="#c8372d" font-weight="bold">✗</text>
+  <text x="60" y="232" font-size="12.5" fill="#0b0b0b" font-weight="bold">decreasing</text>
+  <text x="60" y="250" font-size="12" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">{(int,8), (int,0)}</text>
+  <text x="60" y="267" font-size="11.5" fill="#52514e">the file position would move backwards</text>
+  <rect x="544" y="220" width="50" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <rect x="648" y="220" width="50" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <rect x="596" y="220" width="50" height="26" rx="2" fill="#fbe3e1" stroke="#c8372d" stroke-width="1.4"/>
+  <text x="621.0" y="237.5" font-size="12" fill="#0b0b0b" text-anchor="middle">1</text>
+  <rect x="492" y="220" width="50" height="26" rx="2" fill="#fbe3e1" stroke="#c8372d" stroke-width="1.4"/>
+  <text x="517.0" y="237.5" font-size="12" fill="#0b0b0b" text-anchor="middle">2</text>
+  <path d="M615.0,248 C601.0,264 537.0,264 523.0,249" fill="none" stroke="#c8372d" stroke-width="1.4" marker-end="url(#arr-bad)"/>
+  <text x="40" y="296" font-size="15" fill="#c8372d" font-weight="bold">✗</text>
+  <text x="60" y="296" font-size="12.5" fill="#0b0b0b" font-weight="bold">negative displacement</text>
+  <text x="60" y="314" font-size="12" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">{(int,-4), (int,0)}</text>
+  <text x="60" y="331" font-size="11.5" fill="#52514e">reaches before the start of the filetype</text>
+  <rect x="544" y="284" width="50" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <rect x="596" y="284" width="50" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <rect x="648" y="284" width="50" height="26" rx="2" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.4"/>
+  <rect x="440" y="284" width="50" height="26" rx="2" fill="#fbe3e1" stroke="#c8372d" stroke-width="1.4"/>
+  <text x="465.0" y="301.5" font-size="12" fill="#0b0b0b" text-anchor="middle">1</text>
+  <rect x="492" y="284" width="50" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="517.0" y="301.5" font-size="12" fill="#0b0b0b" text-anchor="middle">2</text>
+  <path d="M471.0,312 C477.0,324 505.0,324 511.0,313" fill="none" stroke="#52514e" stroke-width="1.2" marker-end="url(#arr)"/>
+</svg>

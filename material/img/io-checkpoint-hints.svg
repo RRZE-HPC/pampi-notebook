@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" width="780" height="430" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker>
+    <marker id="arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97a1e"/></marker>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9a5b"/></marker>
+    <marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a5cc2"/></marker>
+  </defs>
+  <rect width="780" height="430" rx="12" fill="#fcfcfb"/>
+  <text x="20" y="26" font-size="14" fill="#0b0b0b" font-weight="bold">writing a large checkpoint: what each hint controls</text>
+  <rect x="20" y="40" width="120" height="62" rx="5" fill="#f1f0ee" stroke="#c9c7c2" stroke-width="1"/>
+  <text x="80" y="54" font-size="11" fill="#52514e" text-anchor="middle">node 0</text>
+  <rect x="28" y="62" width="50" height="28" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="2.4"/>
+  <text x="53" y="80.5" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="bold">rank 0</text>
+  <rect x="82" y="62" width="50" height="28" rx="2" fill="#ffffff" stroke="#8b8a86" stroke-width="1.2"/>
+  <text x="107" y="80.5" font-size="12" fill="#0b0b0b" text-anchor="middle">rank 1</text>
+  <rect x="152" y="40" width="120" height="62" rx="5" fill="#f1f0ee" stroke="#c9c7c2" stroke-width="1"/>
+  <text x="212" y="54" font-size="11" fill="#52514e" text-anchor="middle">node 1</text>
+  <rect x="160" y="62" width="50" height="28" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="2.4"/>
+  <text x="185" y="80.5" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="bold">rank 2</text>
+  <rect x="214" y="62" width="50" height="28" rx="2" fill="#ffffff" stroke="#8b8a86" stroke-width="1.2"/>
+  <text x="239" y="80.5" font-size="12" fill="#0b0b0b" text-anchor="middle">rank 3</text>
+  <rect x="284" y="40" width="120" height="62" rx="5" fill="#f1f0ee" stroke="#c9c7c2" stroke-width="1"/>
+  <text x="344" y="54" font-size="11" fill="#52514e" text-anchor="middle">node 2</text>
+  <rect x="292" y="62" width="50" height="28" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="2.4"/>
+  <text x="317" y="80.5" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="bold">rank 4</text>
+  <rect x="346" y="62" width="50" height="28" rx="2" fill="#ffffff" stroke="#8b8a86" stroke-width="1.2"/>
+  <text x="371" y="80.5" font-size="12" fill="#0b0b0b" text-anchor="middle">rank 5</text>
+  <rect x="416" y="40" width="120" height="62" rx="5" fill="#f1f0ee" stroke="#c9c7c2" stroke-width="1"/>
+  <text x="476" y="54" font-size="11" fill="#52514e" text-anchor="middle">node 3</text>
+  <rect x="424" y="62" width="50" height="28" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="2.4"/>
+  <text x="449" y="80.5" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="bold">rank 6</text>
+  <rect x="478" y="62" width="50" height="28" rx="2" fill="#ffffff" stroke="#8b8a86" stroke-width="1.2"/>
+  <text x="503" y="80.5" font-size="12" fill="#0b0b0b" text-anchor="middle">rank 7</text>
+  <line x1="53" y1="91" x2="80" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="53" y1="91" x2="212" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="53" y1="91" x2="344" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="53" y1="91" x2="476" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="107" y1="91" x2="80" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="107" y1="91" x2="212" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="107" y1="91" x2="344" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="107" y1="91" x2="476" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="185" y1="91" x2="80" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="185" y1="91" x2="212" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="185" y1="91" x2="344" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="185" y1="91" x2="476" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="239" y1="91" x2="80" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="239" y1="91" x2="212" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="239" y1="91" x2="344" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="239" y1="91" x2="476" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="317" y1="91" x2="80" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="317" y1="91" x2="212" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="317" y1="91" x2="344" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="317" y1="91" x2="476" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="371" y1="91" x2="80" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="371" y1="91" x2="212" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="371" y1="91" x2="344" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="371" y1="91" x2="476" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="449" y1="91" x2="80" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="449" y1="91" x2="212" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="449" y1="91" x2="344" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="449" y1="91" x2="476" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="503" y1="91" x2="80" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="503" y1="91" x2="212" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="503" y1="91" x2="344" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <line x1="503" y1="91" x2="476" y2="145" stroke="#a8a6a1" stroke-width="0.8"/>
+  <rect x="24" y="146" width="112" height="40" rx="4" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.8"/>
+  <text x="80" y="162" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">aggregator 0</text>
+  <text x="80" y="177" font-size="11" fill="#52514e" text-anchor="middle">rank 0 · 1 MiB buffer</text>
+  <rect x="156" y="146" width="112" height="40" rx="4" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.8"/>
+  <text x="212" y="162" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">aggregator 1</text>
+  <text x="212" y="177" font-size="11" fill="#52514e" text-anchor="middle">rank 2 · 1 MiB buffer</text>
+  <rect x="288" y="146" width="112" height="40" rx="4" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.8"/>
+  <text x="344" y="162" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">aggregator 2</text>
+  <text x="344" y="177" font-size="11" fill="#52514e" text-anchor="middle">rank 4 · 1 MiB buffer</text>
+  <rect x="420" y="146" width="112" height="40" rx="4" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.8"/>
+  <text x="476" y="162" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">aggregator 3</text>
+  <text x="476" y="177" font-size="11" fill="#52514e" text-anchor="middle">rank 6 · 1 MiB buffer</text>
+  <rect x="20.0" y="236" width="62.5" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="51.25" y="253" font-size="11" fill="#0b0b0b" text-anchor="middle">stripe 0</text>
+  <rect x="84.5" y="236" width="62.5" height="26" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="115.75" y="253" font-size="11" fill="#0b0b0b" text-anchor="middle">stripe 1</text>
+  <rect x="149.0" y="236" width="62.5" height="26" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.4"/>
+  <text x="180.25" y="253" font-size="11" fill="#0b0b0b" text-anchor="middle">stripe 2</text>
+  <rect x="213.5" y="236" width="62.5" height="26" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.4"/>
+  <text x="244.75" y="253" font-size="11" fill="#0b0b0b" text-anchor="middle">stripe 3</text>
+  <rect x="278.0" y="236" width="62.5" height="26" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="309.25" y="253" font-size="11" fill="#0b0b0b" text-anchor="middle">stripe 4</text>
+  <rect x="342.5" y="236" width="62.5" height="26" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="373.75" y="253" font-size="11" fill="#0b0b0b" text-anchor="middle">stripe 5</text>
+  <rect x="407.0" y="236" width="62.5" height="26" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.4"/>
+  <text x="438.25" y="253" font-size="11" fill="#0b0b0b" text-anchor="middle">stripe 6</text>
+  <rect x="471.5" y="236" width="62.5" height="26" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.4"/>
+  <text x="502.75" y="253" font-size="11" fill="#0b0b0b" text-anchor="middle">stripe 7</text>
+  <line x1="80" y1="187" x2="51.25" y2="233" stroke="#2a78d6" stroke-width="1.4" marker-end="url(#arr0)"/>
+  <line x1="212" y1="187" x2="115.75" y2="233" stroke="#d97a1e" stroke-width="1.4" marker-end="url(#arr1)"/>
+  <line x1="344" y1="187" x2="180.25" y2="233" stroke="#2f9a5b" stroke-width="1.4" marker-end="url(#arr2)"/>
+  <line x1="476" y1="187" x2="244.75" y2="233" stroke="#8a5cc2" stroke-width="1.4" marker-end="url(#arr3)"/>
+  <line x1="80" y1="187" x2="309.25" y2="233" stroke="#2a78d6" stroke-width="1.4" marker-end="url(#arr0)"/>
+  <line x1="212" y1="187" x2="373.75" y2="233" stroke="#d97a1e" stroke-width="1.4" marker-end="url(#arr1)"/>
+  <line x1="344" y1="187" x2="438.25" y2="233" stroke="#2f9a5b" stroke-width="1.4" marker-end="url(#arr2)"/>
+  <line x1="476" y1="187" x2="502.75" y2="233" stroke="#8a5cc2" stroke-width="1.4" marker-end="url(#arr3)"/>
+  <line x1="51.25" y1="263" x2="80" y2="327" stroke="#2a78d6" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arr0)"/>
+  <line x1="115.75" y1="263" x2="212" y2="327" stroke="#d97a1e" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arr1)"/>
+  <line x1="180.25" y1="263" x2="344" y2="327" stroke="#2f9a5b" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arr2)"/>
+  <line x1="244.75" y1="263" x2="476" y2="327" stroke="#8a5cc2" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arr3)"/>
+  <line x1="309.25" y1="263" x2="80" y2="327" stroke="#2a78d6" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arr0)"/>
+  <line x1="373.75" y1="263" x2="212" y2="327" stroke="#d97a1e" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arr1)"/>
+  <line x1="438.25" y1="263" x2="344" y2="327" stroke="#2f9a5b" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arr2)"/>
+  <line x1="502.75" y1="263" x2="476" y2="327" stroke="#8a5cc2" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arr3)"/>
+  <rect x="28" y="330" width="104" height="40" rx="6" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.8"/>
+  <text x="80" y="346" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">OST 0</text>
+  <text x="80" y="361" font-size="11" fill="#52514e" text-anchor="middle">stripes 0, 4</text>
+  <rect x="160" y="330" width="104" height="40" rx="6" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.8"/>
+  <text x="212" y="346" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">OST 1</text>
+  <text x="212" y="361" font-size="11" fill="#52514e" text-anchor="middle">stripes 1, 5</text>
+  <rect x="292" y="330" width="104" height="40" rx="6" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.8"/>
+  <text x="344" y="346" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">OST 2</text>
+  <text x="344" y="361" font-size="11" fill="#52514e" text-anchor="middle">stripes 2, 6</text>
+  <rect x="424" y="330" width="104" height="40" rx="6" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.8"/>
+  <text x="476" y="346" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">OST 3</text>
+  <text x="476" y="361" font-size="11" fill="#52514e" text-anchor="middle">stripes 3, 7</text>
+  <line x1="552" y1="40" x2="552" y2="370" stroke="#e4e3df" stroke-width="1"/>
+  <text x="562" y="56" font-size="11" fill="#52514e">processes: one aggregator per node</text>
+  <text x="562" y="72" font-size="11" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">cb_nodes = 4</text>
+  <text x="562" y="118" font-size="11" fill="#52514e">phase 1: exchange in memory</text>
+  <text x="562" y="160" font-size="11" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">cb_buffer_size = 1 MiB</text>
+  <text x="562" y="176" font-size="11" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">romio_cb_write = enable</text>
+  <text x="562" y="192" font-size="11" fill="#8b8a86" font-family="Menlo, Consolas, monospace">collective_buffering = true</text>
+  <text x="562" y="206" font-size="11" fill="#52514e">reserved, but ROMIO ignores it</text>
+  <text x="562" y="226" font-size="11" fill="#52514e">phase 2: few large writes</text>
+  <text x="562" y="246" font-size="11" fill="#52514e">the file, 8 MiB:</text>
+  <text x="562" y="262" font-size="11" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">striping_unit = 1 MiB</text>
+  <text x="562" y="300" font-size="11" fill="#52514e">stripe s lives on OST s mod 4</text>
+  <text x="562" y="342" font-size="11" fill="#52514e">Lustre storage targets:</text>
+  <text x="562" y="358" font-size="11" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">striping_factor = 4</text>
+  <text x="562" y="374" font-size="11" fill="#52514e">only when the file is created</text>
+  <text x="20" y="400" font-size="12" fill="#2f9a5b">each aggregator writes whole stripes, all to its own OST: no lock is shared with another aggregator</text>
+  <text x="20" y="418" font-size="11" fill="#52514e">cb_buffer_size = striping_unit, cb_nodes = striping_factor</text>
+</svg>
