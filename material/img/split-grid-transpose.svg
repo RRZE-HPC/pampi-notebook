@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" width="780" height="400" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52514e"/>
+    </marker>
+  </defs>
+  <rect width="780" height="400" rx="12" fill="#fcfcfb"/>
+  <text x="30" y="30" font-size="15" font-weight="bold" fill="#0b0b0b">z = Aᵀy with the stored blocks of A</text>
+  <text x="420" y="30" font-size="15" font-weight="bold" fill="#0b0b0b">block view of z = Aᵀy</text>
+  <g font-size="12" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">
+    <text x="142" y="60">col 0</text><text x="214" y="60">col 1</text><text x="286" y="60">col 2</text>
+    <text x="60" y="60">y</text>
+  </g>
+  <g font-size="13" text-anchor="middle" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">
+    <rect x="40" y="74" width="40" height="40" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/><text x="60" y="99">y<tspan font-size="9" dy="3">0</tspan></text>
+    <rect x="40" y="128" width="40" height="40" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/><text x="60" y="153">y<tspan font-size="9" dy="3">1</tspan></text>
+    <rect x="40" y="182" width="40" height="40" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/><text x="60" y="207">y<tspan font-size="9" dy="3">2</tspan></text>
+    <rect x="40" y="236" width="40" height="40" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/><text x="60" y="261">y<tspan font-size="9" dy="3">3</tspan></text>
+  </g>
+  <line x1="82" y1="94" x2="106" y2="94" stroke="#2a78d6" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="82" y1="148" x2="106" y2="148" stroke="#2a78d6" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="82" y1="202" x2="106" y2="202" stroke="#2a78d6" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="82" y1="256" x2="106" y2="256" stroke="#2a78d6" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <rect x="248" y="68" width="76" height="214" rx="8" fill="none" stroke="#d97a1e" stroke-width="3" stroke-dasharray="7 4"/>
+  <rect x="110" y="74" width="64" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/>
+  <text x="114" y="85" font-size="9" fill="#52514e" font-family="Menlo, Consolas, monospace">0</text>
+  <text x="142" y="100" font-size="13" text-anchor="middle" fill="#52514e" font-family="Menlo, Consolas, monospace">A<tspan font-size="9" dy="3">00</tspan></text>
+  <rect x="182" y="74" width="64" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/>
+  <text x="186" y="85" font-size="9" fill="#52514e" font-family="Menlo, Consolas, monospace">1</text>
+  <text x="214" y="100" font-size="13" text-anchor="middle" fill="#52514e" font-family="Menlo, Consolas, monospace">A<tspan font-size="9" dy="3">01</tspan></text>
+  <rect x="254" y="74" width="64" height="40" rx="4" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.2"/>
+  <text x="258" y="85" font-size="9" fill="#52514e" font-family="Menlo, Consolas, monospace">2</text>
+  <text x="288" y="100" font-size="13" text-anchor="middle" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">A<tspan font-size="9" dy="3">02</tspan><tspan font-size="9" dy="-9">T</tspan><tspan dy="6">y</tspan><tspan font-size="9" dy="3">0</tspan></text>
+  <rect x="110" y="128" width="64" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/>
+  <text x="114" y="139" font-size="9" fill="#52514e" font-family="Menlo, Consolas, monospace">3</text>
+  <text x="142" y="154" font-size="13" text-anchor="middle" fill="#52514e" font-family="Menlo, Consolas, monospace">A<tspan font-size="9" dy="3">10</tspan></text>
+  <rect x="182" y="128" width="64" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/>
+  <text x="186" y="139" font-size="9" fill="#52514e" font-family="Menlo, Consolas, monospace">4</text>
+  <text x="214" y="154" font-size="13" text-anchor="middle" fill="#52514e" font-family="Menlo, Consolas, monospace">A<tspan font-size="9" dy="3">11</tspan></text>
+  <rect x="254" y="128" width="64" height="40" rx="4" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.2"/>
+  <text x="258" y="139" font-size="9" fill="#52514e" font-family="Menlo, Consolas, monospace">5</text>
+  <text x="288" y="154" font-size="13" text-anchor="middle" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">A<tspan font-size="9" dy="3">12</tspan><tspan font-size="9" dy="-9">T</tspan><tspan dy="6">y</tspan><tspan font-size="9" dy="3">1</tspan></text>
+  <rect x="110" y="182" width="64" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/>
+  <text x="114" y="193" font-size="9" fill="#52514e" font-family="Menlo, Consolas, monospace">6</text>
+  <text x="142" y="208" font-size="13" text-anchor="middle" fill="#52514e" font-family="Menlo, Consolas, monospace">A<tspan font-size="9" dy="3">20</tspan></text>
+  <rect x="182" y="182" width="64" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/>
+  <text x="186" y="193" font-size="9" fill="#52514e" font-family="Menlo, Consolas, monospace">7</text>
+  <text x="214" y="208" font-size="13" text-anchor="middle" fill="#52514e" font-family="Menlo, Consolas, monospace">A<tspan font-size="9" dy="3">21</tspan></text>
+  <rect x="254" y="182" width="64" height="40" rx="4" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.2"/>
+  <text x="258" y="193" font-size="9" fill="#52514e" font-family="Menlo, Consolas, monospace">8</text>
+  <text x="288" y="208" font-size="13" text-anchor="middle" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">A<tspan font-size="9" dy="3">22</tspan><tspan font-size="9" dy="-9">T</tspan><tspan dy="6">y</tspan><tspan font-size="9" dy="3">2</tspan></text>
+  <rect x="110" y="236" width="64" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/>
+  <text x="114" y="247" font-size="9" fill="#52514e" font-family="Menlo, Consolas, monospace">9</text>
+  <text x="142" y="262" font-size="13" text-anchor="middle" fill="#52514e" font-family="Menlo, Consolas, monospace">A<tspan font-size="9" dy="3">30</tspan></text>
+  <rect x="182" y="236" width="64" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/>
+  <text x="186" y="247" font-size="9" fill="#52514e" font-family="Menlo, Consolas, monospace">10</text>
+  <text x="214" y="262" font-size="13" text-anchor="middle" fill="#52514e" font-family="Menlo, Consolas, monospace">A<tspan font-size="9" dy="3">31</tspan></text>
+  <rect x="254" y="236" width="64" height="40" rx="4" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.2"/>
+  <text x="258" y="247" font-size="9" fill="#52514e" font-family="Menlo, Consolas, monospace">11</text>
+  <text x="288" y="262" font-size="13" text-anchor="middle" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">A<tspan font-size="9" dy="3">32</tspan><tspan font-size="9" dy="-9">T</tspan><tspan dy="6">y</tspan><tspan font-size="9" dy="3">3</tspan></text>
+  <line x1="286" y1="285" x2="286" y2="312" stroke="#52514e" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="266" y="314" width="40" height="34" fill="#fbe9d6" stroke="#d97a1e" stroke-width="2"/>
+  <text x="286" y="336" font-size="13" text-anchor="middle" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">z<tspan font-size="9" dy="3">2</tspan></text>
+  <text x="274" y="303" font-size="12" text-anchor="end" fill="#0b0b0b"><tspan font-family="Menlo, Consolas, monospace">MPI_Allreduce</tspan> over <tspan fill="#d97a1e" font-weight="bold" font-family="Menlo, Consolas, monospace">colcomm</tspan></text>
+  <g font-size="12" text-anchor="middle" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">
+    <rect x="410" y="96" width="36" height="44" fill="#fcfcfb" stroke="#52514e" stroke-width="1"/><text x="428" y="122">z<tspan font-size="9" dy="3">0</tspan></text>
+    <rect x="410" y="140" width="36" height="44" fill="#fcfcfb" stroke="#52514e" stroke-width="1"/><text x="428" y="166">z<tspan font-size="9" dy="3">1</tspan></text>
+    <rect x="410" y="184" width="36" height="44" fill="#fbe9d6" stroke="#d97a1e" stroke-width="2"/><text x="428" y="210">z<tspan font-size="9" dy="3">2</tspan></text>
+    <text x="462" y="168" font-size="18">=</text>
+    <rect x="478" y="96" width="200" height="132" fill="#fcfcfb" stroke="#52514e"/>
+    <rect x="478" y="184" width="200" height="44" fill="#fbe9d6" stroke="#d97a1e" stroke-width="2"/>
+    <text x="503" y="122" fill="#52514e">A<tspan font-size="9" dy="3">00</tspan><tspan font-size="9" dy="-9">T</tspan></text>
+    <text x="553" y="122" fill="#52514e">A<tspan font-size="9" dy="3">10</tspan><tspan font-size="9" dy="-9">T</tspan></text>
+    <text x="603" y="122" fill="#52514e">A<tspan font-size="9" dy="3">20</tspan><tspan font-size="9" dy="-9">T</tspan></text>
+    <text x="653" y="122" fill="#52514e">A<tspan font-size="9" dy="3">30</tspan><tspan font-size="9" dy="-9">T</tspan></text>
+    <text x="503" y="166" fill="#52514e">A<tspan font-size="9" dy="3">01</tspan><tspan font-size="9" dy="-9">T</tspan></text>
+    <text x="553" y="166" fill="#52514e">A<tspan font-size="9" dy="3">11</tspan><tspan font-size="9" dy="-9">T</tspan></text>
+    <text x="603" y="166" fill="#52514e">A<tspan font-size="9" dy="3">21</tspan><tspan font-size="9" dy="-9">T</tspan></text>
+    <text x="653" y="166" fill="#52514e">A<tspan font-size="9" dy="3">31</tspan><tspan font-size="9" dy="-9">T</tspan></text>
+    <text x="503" y="210" fill="#0b0b0b">A<tspan font-size="9" dy="3">02</tspan><tspan font-size="9" dy="-9">T</tspan></text>
+    <text x="553" y="210" fill="#0b0b0b">A<tspan font-size="9" dy="3">12</tspan><tspan font-size="9" dy="-9">T</tspan></text>
+    <text x="603" y="210" fill="#0b0b0b">A<tspan font-size="9" dy="3">22</tspan><tspan font-size="9" dy="-9">T</tspan></text>
+    <text x="653" y="210" fill="#0b0b0b">A<tspan font-size="9" dy="3">32</tspan><tspan font-size="9" dy="-9">T</tspan></text>
+    <text x="694" y="168" font-size="18">·</text>
+    <rect x="708" y="74" width="36" height="44" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/><text x="726" y="100">y<tspan font-size="9" dy="3">0</tspan></text>
+    <rect x="708" y="118" width="36" height="44" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/><text x="726" y="144">y<tspan font-size="9" dy="3">1</tspan></text>
+    <rect x="708" y="162" width="36" height="44" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/><text x="726" y="188">y<tspan font-size="9" dy="3">2</tspan></text>
+    <rect x="708" y="206" width="36" height="44" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/><text x="726" y="232">y<tspan font-size="9" dy="3">3</tspan></text>
+  </g>
+  <g font-size="15" font-weight="bold" font-style="italic" text-anchor="middle" fill="#0b0b0b">
+    <text x="428" y="250">z</text><text x="578" y="250">Aᵀ</text><text x="726" y="272">y</text>
+  </g>
+  <g font-size="13" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">
+    <text x="420" y="306">z<tspan font-size="9" dy="3">2</tspan><tspan dy="-3"> =</tspan></text>
+    <text x="490" y="306">A<tspan font-size="9" dy="3">02</tspan><tspan font-size="9" dy="-9">T</tspan><tspan dy="6">y</tspan><tspan font-size="9" dy="3">0</tspan></text>
+    <text x="566" y="306">A<tspan font-size="9" dy="3">12</tspan><tspan font-size="9" dy="-9">T</tspan><tspan dy="6">y</tspan><tspan font-size="9" dy="3">1</tspan></text>
+    <text x="528" y="306">+</text>
+    <text x="642" y="306">A<tspan font-size="9" dy="3">22</tspan><tspan font-size="9" dy="-9">T</tspan><tspan dy="6">y</tspan><tspan font-size="9" dy="3">2</tspan></text>
+    <text x="604" y="306">+</text>
+    <text x="718" y="306">A<tspan font-size="9" dy="3">32</tspan><tspan font-size="9" dy="-9">T</tspan><tspan dy="6">y</tspan><tspan font-size="9" dy="3">3</tspan></text>
+    <text x="680" y="306">+</text>
+  </g>
+  <g font-size="10.5" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">
+    <text x="490" y="326">rank 2</text><text x="566" y="326">rank 5</text><text x="642" y="326">rank 8</text><text x="718" y="326">rank 11</text>
+  </g>
+  <text x="420" y="346" font-size="12" fill="#52514e">block row 2 of Aᵀ = block column 2 of A, transposed</text>
+  <text x="30" y="374" font-size="12.5" fill="#0b0b0b">rank (i, 2) computes its part A<tspan font-size="9" dy="3">i2</tspan><tspan font-size="9" dy="-9">T</tspan><tspan dy="6"> y</tspan><tspan font-size="9" dy="3">i</tspan><tspan dy="-3"> from its own block A</tspan><tspan font-size="9" dy="3">i2</tspan><tspan dy="-3"> and the y</tspan><tspan font-size="9" dy="3">i</tspan><tspan dy="-3"> from the row allreduce: no copy of Aᵀ is ever made</tspan></text>
+  <text x="30" y="392" font-size="12.5" fill="#0b0b0b"><tspan font-family="Menlo, Consolas, monospace">MPI_Allreduce</tspan> over <tspan fill="#d97a1e" font-weight="bold">colcomm</tspan> sums the four parts; afterwards ranks 2, 5, 8, 11 all hold z<tspan font-size="9" dy="3">2</tspan></text>
+</svg>

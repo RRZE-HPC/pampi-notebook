@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" width="780" height="330" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52514e"/>
+    </marker>
+  </defs>
+  <rect width="780" height="330" rx="12" fill="#fcfcfb"/>
+  <text x="30" y="30" font-size="15" font-weight="bold" fill="#0b0b0b">4 × 3 process grid, rank = 3 · row + col</text>
+  <text x="440" y="30" font-size="15" font-weight="bold" fill="#0b0b0b">block matrix–vector product</text>
+
+  <!-- column labels -->
+  <g font-size="12" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">
+    <text x="122" y="60">col 0</text><text x="192" y="60">col 1</text><text x="262" y="60">col 2</text>
+  </g>
+  <g font-size="12" fill="#52514e" font-family="Menlo, Consolas, monospace">
+    <text x="30" y="94">row 0</text><text x="30" y="148">row 1</text><text x="30" y="202">row 2</text><text x="30" y="256">row 3</text>
+  </g>
+  <!-- bands -->
+  <rect x="80" y="122" width="224" height="50" rx="8" fill="none" stroke="#2a78d6" stroke-width="3"/>
+  <rect x="232" y="68" width="60" height="212" rx="8" fill="none" stroke="#d97a1e" stroke-width="3" stroke-dasharray="7 4"/>
+  <g font-size="16" font-weight="bold" text-anchor="middle" fill="#0b0b0b">
+    <rect x="94"  y="74"  width="56" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/><text x="122" y="100">0</text>
+    <rect x="164" y="74"  width="56" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/><text x="192" y="100">1</text>
+    <rect x="234" y="74"  width="56" height="40" rx="4" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.2"/><text x="262" y="100">2</text>
+    <rect x="94"  y="128" width="56" height="40" rx="4" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.2"/><text x="122" y="154">3</text>
+    <rect x="164" y="128" width="56" height="40" rx="4" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.2"/><text x="192" y="154">4</text>
+    <rect x="234" y="128" width="56" height="40" rx="4" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.2"/><text x="262" y="154">5</text>
+    <rect x="94"  y="182" width="56" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/><text x="122" y="208">6</text>
+    <rect x="164" y="182" width="56" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/><text x="192" y="208">7</text>
+    <rect x="234" y="182" width="56" height="40" rx="4" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.2"/><text x="262" y="208">8</text>
+    <rect x="94"  y="236" width="56" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/><text x="122" y="262">9</text>
+    <rect x="164" y="236" width="56" height="40" rx="4" fill="#ecebe7" stroke="#52514e" stroke-width="1.2"/><text x="192" y="262">10</text>
+    <rect x="234" y="236" width="56" height="40" rx="4" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.2"/><text x="262" y="262">11</text>
+  </g>
+  <g font-size="12" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">
+    <text x="30" y="302"><tspan fill="#2a78d6" font-weight="bold">rowcomm</tspan>: color = row, key = col</text>
+    <text x="30" y="320"><tspan fill="#d97a1e" font-weight="bold">colcomm</tspan>: color = col, key = row</text>
+  </g>
+
+  <!-- matrix-vector -->
+  <g font-size="13" text-anchor="middle" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">
+    <rect x="440" y="74"  width="40" height="40" fill="#ecebe7" stroke="#52514e"/><text x="460" y="99">y₀</text>
+    <rect x="440" y="128" width="40" height="40" fill="#e3edfa" stroke="#2a78d6" stroke-width="2"/><text x="460" y="153">y₁</text>
+    <rect x="440" y="182" width="40" height="40" fill="#ecebe7" stroke="#52514e"/><text x="460" y="207">y₂</text>
+    <rect x="440" y="236" width="40" height="40" fill="#ecebe7" stroke="#52514e"/><text x="460" y="261">y₃</text>
+    <text x="500" y="180" font-size="18">=</text>
+    <rect x="520" y="74"  width="150" height="202" fill="#fcfcfb" stroke="#52514e"/>
+    <rect x="520" y="128" width="150" height="40" fill="#e3edfa" stroke="#2a78d6" stroke-width="2"/>
+    <text x="545" y="153">A₁₀</text><text x="595" y="153">A₁₁</text><text x="645" y="153">A₁₂</text>
+    <rect x="690" y="74"  width="40" height="202" fill="#fcfcfb" stroke="#52514e"/>
+    <line x1="690" y1="141" x2="730" y2="141" stroke="#52514e"/><line x1="690" y1="208" x2="730" y2="208" stroke="#52514e"/>
+    <text x="710" y="113">x₀</text><text x="710" y="180">x₁</text><text x="710" y="247">x₂</text>
+  </g>
+  <text x="440" y="302" font-size="12.5" fill="#0b0b0b">rank (1, j) computes its part A<tspan font-size="9" dy="3">1j</tspan><tspan dy="-3"> x</tspan><tspan font-size="9" dy="3">j</tspan></text>
+  <text x="440" y="320" font-size="12.5" fill="#0b0b0b"><tspan font-family="Menlo, Consolas, monospace">MPI_Allreduce</tspan> over <tspan fill="#2a78d6" font-weight="bold">rowcomm</tspan> sums them to y<tspan font-size="9" dy="3">1</tspan></text>
+</svg>

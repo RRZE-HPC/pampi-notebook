@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" width="780" height="330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="780" height="330" rx="12" fill="#fcfcfb"/>
+  <rect x="20" y="16" width="740" height="250" rx="14" fill="none" stroke="#52514e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="36" y="38" font-size="14" font-weight="bold" fill="#0b0b0b">one node — <tspan font-family="Menlo, Consolas, monospace" font-weight="normal">shmcomm = MPI_Comm_split_type(…, MPI_COMM_TYPE_SHARED, …)</tspan></text>
+
+  <!-- virtual address spaces -->
+  <g font-size="13" font-weight="bold" fill="#0b0b0b" text-anchor="middle">
+    <text x="115" y="66">node rank 0</text><text x="295" y="66">node rank 1</text><text x="475" y="66">node rank 2</text><text x="655" y="66">node rank 3</text>
+  </g>
+  <g font-size="10.5" fill="#52514e" text-anchor="middle"><text x="115" y="80">virtual address space</text><text x="295" y="80">virtual address space</text><text x="475" y="80">virtual address space</text><text x="655" y="80">virtual address space</text></g>
+  <rect x="55"  y="88" width="120" height="96" rx="4" fill="#ecebe7" stroke="#52514e"/>
+  <rect x="235" y="88" width="120" height="96" rx="4" fill="#ecebe7" stroke="#52514e"/>
+  <rect x="415" y="88" width="120" height="96" rx="4" fill="#ecebe7" stroke="#52514e"/>
+  <rect x="595" y="88" width="120" height="96" rx="4" fill="#ecebe7" stroke="#52514e"/>
+  <rect x="55"  y="96"  width="120" height="26" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <rect x="235" y="148" width="120" height="26" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <rect x="415" y="122" width="120" height="26" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <rect x="595" y="104" width="120" height="26" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <g font-size="10.5" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">
+    <text x="115" y="113">0x108fb8000</text>
+    <text x="295" y="165">0x1088dc000</text>
+    <text x="475" y="139">0x108660000</text>
+    <text x="655" y="121">0x1069d8000</text>
+  </g>
+
+  <!-- mappings -->
+  <g stroke="#d97a1e" stroke-width="1.5" fill="none">
+    <path d="M115,122 C115,180 300,190 330,222"/>
+    <path d="M295,174 C295,200 360,205 370,222"/>
+    <path d="M475,148 C475,195 420,205 410,222"/>
+    <path d="M655,130 C655,190 480,195 450,222"/>
+  </g>
+
+  <!-- physical segment -->
+  <rect x="300" y="222" width="180" height="32" rx="4" fill="#fbe9d6" stroke="#d97a1e" stroke-width="2.5"/>
+  <text x="390" y="243" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b0b0b">table — one physical copy</text>
+  <text x="500" y="243" font-size="11.5" fill="#52514e">physical memory</text>
+
+  <text x="30" y="292" font-size="12.5" fill="#0b0b0b">Every process gets the segment's address from <tspan font-family="Menlo, Consolas, monospace">MPI_Win_shared_query()</tspan> — in general a <tspan font-weight="bold">different</tspan> virtual address.</text>
+  <text x="30" y="312" font-size="12.5" fill="#0b0b0b">A pointer is only valid in the process that computed it: store <tspan font-weight="bold">offsets</tspan> (indices) in shared data, never pointers.</text>
+</svg>

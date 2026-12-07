@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 290" width="780" height="290" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52514e"/>
+    </marker>
+  </defs>
+  <rect width="780" height="290" rx="12" fill="#fcfcfb"/>
+  <text x="30" y="30" font-size="15" font-weight="bold" fill="#0b0b0b">two-sided: both processes take part</text>
+  <text x="400" y="30" font-size="15" font-weight="bold" fill="#0b0b0b">one-sided (RMA): only the origin acts</text>
+  <line x1="380" y1="20" x2="380" y2="275" stroke="#e4e3df" stroke-width="2"/>
+
+  <!-- two-sided -->
+  <rect x="30"  y="60" width="140" height="150" rx="10" fill="#e3edfa" stroke="#2a78d6" stroke-width="2"/>
+  <rect x="220" y="60" width="140" height="150" rx="10" fill="#e3edfa" stroke="#2a78d6" stroke-width="2"/>
+  <text x="100" y="82" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b0b0b">rank 0</text>
+  <text x="290" y="82" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b0b0b">rank 1</text>
+  <rect x="60" y="120" width="80" height="30" rx="3" fill="#fcfcfb" stroke="#52514e"/><text x="100" y="140" font-size="12" text-anchor="middle" fill="#52514e">sendbuf</text>
+  <rect x="250" y="120" width="80" height="30" rx="3" fill="#fcfcfb" stroke="#52514e"/><text x="290" y="140" font-size="12" text-anchor="middle" fill="#52514e">recvbuf</text>
+  <line x1="142" y1="135" x2="246" y2="135" stroke="#52514e" stroke-width="2" marker-end="url(#arr)"/>
+  <g font-size="11.5" text-anchor="middle" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">
+    <text x="100" y="190">MPI_Send(…)</text>
+    <text x="290" y="190">MPI_Recv(…)</text>
+  </g>
+  <text x="195" y="240" font-size="12.5" text-anchor="middle" fill="#52514e">the receiver must know that a message comes</text>
+  <text x="195" y="258" font-size="12.5" text-anchor="middle" fill="#52514e">and post a matching receive</text>
+
+  <!-- one-sided -->
+  <rect x="400" y="60" width="90" height="150" rx="10" fill="#e3edfa" stroke="#2a78d6" stroke-width="2"/>
+  <text x="445" y="82" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b0b0b">origin 0</text>
+  <rect x="610" y="60" width="140" height="150" rx="10" fill="#e3edfa" stroke="#2a78d6" stroke-width="2"/>
+  <text x="680" y="82" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b0b0b">target 1</text>
+  <rect x="630" y="96" width="100" height="70" rx="4" fill="#fbe9d6" stroke="#d97a1e" stroke-width="2"/>
+  <text x="680" y="116" font-size="12" font-weight="bold" text-anchor="middle" fill="#0b0b0b">window</text>
+  <line x1="630" y1="128" x2="730" y2="128" stroke="#d97a1e"/>
+  <line x1="655" y1="128" x2="655" y2="166" stroke="#d97a1e"/><line x1="680" y1="128" x2="680" y2="166" stroke="#d97a1e"/><line x1="705" y1="128" x2="705" y2="166" stroke="#d97a1e"/>
+  <g font-size="10" text-anchor="middle" fill="#52514e" font-family="Menlo, Consolas, monospace"><text x="642" y="151">0</text><text x="667" y="151">1</text><text x="692" y="151">2</text><text x="717" y="151">3</text></g>
+  <text x="680" y="190" font-size="11" text-anchor="middle" fill="#52514e">computes,</text>
+  <text x="680" y="203" font-size="11" text-anchor="middle" fill="#52514e">calls nothing</text>
+  <g font-size="11.5" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">
+    <line x1="494" y1="110" x2="626" y2="110" stroke="#52514e" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="502" y="104">MPI_Put</text>
+    <line x1="626" y1="140" x2="494" y2="140" stroke="#52514e" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="502" y="134">MPI_Get</text>
+    <line x1="494" y1="172" x2="626" y2="158" stroke="#52514e" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="498" y="190">MPI_Accumulate</text>
+  </g>
+  <text x="580" y="240" font-size="12.5" text-anchor="middle" fill="#52514e">the origin chooses target rank, displacement and</text>
+  <text x="580" y="258" font-size="12.5" text-anchor="middle" fill="#52514e">data — synchronization delimits when it is visible</text>
+</svg>
