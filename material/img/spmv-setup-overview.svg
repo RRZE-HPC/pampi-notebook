@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 418" width="780" height="418" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker>
+    <marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker>
+    <marker id="arro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97a1e"/></marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a3a29c"/></marker>
+    <marker id="arr0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9a5b"/></marker>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a5cc2"/></marker>
+    <pattern id="pad" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fcfcfb"/><line x1="0" y1="0" x2="0" y2="6" stroke="#e4e3df" stroke-width="3"/></pattern>
+  </defs>
+  <rect width="780" height="418" rx="12" fill="#fcfcfb"/>
+  <text x="28" y="34" font-size="13.5" fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">setup_halo()</text>
+  <text x="140" y="34" font-size="12.5" fill="#52514e">runs steps 1 – 4 once; halo_exchange() runs before every SpMV</text>
+  <text x="28" y="62" font-size="11.5" fill="#52514e" font-weight="bold">step</text>
+  <text x="272" y="62" font-size="11.5" fill="#52514e" font-weight="bold">result on every process</text>
+  <text x="580" y="62" font-size="11.5" fill="#52514e" font-weight="bold">communication</text>
+  <rect x="28" y="74" width="228" height="50" rx="5" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <circle cx="46" cy="92" r="10" fill="#ffffff" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="46" y="96" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">1</text>
+  <text x="64" y="96" font-size="12.5" fill="#0b0b0b" font-weight="bold">externals</text>
+  <text x="64" y="112" font-size="10.5" fill="#52514e" font-family="Menlo, Consolas, monospace">identify_externals()</text>
+  <text x="272" y="91" font-size="11.5"><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">ext</tspan><tspan fill="#0b0b0b">: the distinct external</tspan></text>
+  <text x="272" y="107" font-size="11.5"><tspan fill="#0b0b0b">columns, sorted</tspan></text>
+  <text x="580" y="91" font-size="11"><tspan fill="#a3a29c">none</tspan></text>
+  <line x1="142" y1="124" x2="142" y2="132" stroke="#52514e" stroke-width="1.2"/>
+  <rect x="28" y="132" width="228" height="66" rx="5" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <circle cx="46" cy="150" r="10" fill="#ffffff" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="46" y="154" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">2</text>
+  <text x="64" y="154" font-size="12.5" fill="#0b0b0b" font-weight="bold">owners + topology</text>
+  <text x="64" y="170" font-size="10.5" fill="#52514e" font-family="Menlo, Consolas, monospace">find_owners()</text>
+  <text x="64" y="184" font-size="10.5" fill="#52514e" font-family="Menlo, Consolas, monospace">setup_topology()</text>
+  <text x="272" y="149" font-size="11.5"><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">owner</tspan><tspan fill="#0b0b0b">, </tspan><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">recvFrom</tspan></text>
+  <text x="272" y="165" font-size="11.5"><tspan fill="#0b0b0b">graph comm with </tspan><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">sources</tspan><tspan fill="#0b0b0b">, </tspan><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">recvCounts</tspan></text>
+  <text x="272" y="181" font-size="11.5"><tspan fill="#0b0b0b">and </tspan><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">destinations</tspan><tspan fill="#0b0b0b">, </tspan><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">sendCounts</tspan></text>
+  <text x="580" y="149" font-size="11"><tspan fill="#2a78d6" font-family="Menlo, Consolas, monospace">MPI_Allgather()</tspan></text>
+  <text x="580" y="165" font-size="11"><tspan fill="#2a78d6" font-family="Menlo, Consolas, monospace">MPI_Dist_graph_create()</tspan></text>
+  <text x="580" y="181" font-size="11"><tspan fill="#2a78d6" font-family="Menlo, Consolas, monospace">MPI_Dist_graph_neighbors()</tspan></text>
+  <line x1="142" y1="198" x2="142" y2="206" stroke="#52514e" stroke-width="1.2"/>
+  <rect x="28" y="206" width="228" height="50" rx="5" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <circle cx="46" cy="224" r="10" fill="#ffffff" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="46" y="228" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">3</text>
+  <text x="64" y="228" font-size="12.5" fill="#0b0b0b" font-weight="bold">localize</text>
+  <text x="64" y="244" font-size="10.5" fill="#52514e" font-family="Menlo, Consolas, monospace">localize()</text>
+  <text x="272" y="223" font-size="11.5"><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">rdispls</tspan><tspan fill="#0b0b0b">, </tspan><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">extReordered</tspan></text>
+  <text x="272" y="239" font-size="11.5"><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">col[]</tspan><tspan fill="#0b0b0b"> with local indices</tspan></text>
+  <text x="580" y="223" font-size="11"><tspan fill="#a3a29c">none</tspan></text>
+  <line x1="142" y1="256" x2="142" y2="264" stroke="#52514e" stroke-width="1.2"/>
+  <rect x="28" y="264" width="228" height="50" rx="5" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <circle cx="46" cy="282" r="10" fill="#ffffff" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="46" y="286" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">4</text>
+  <text x="64" y="286" font-size="12.5" fill="#0b0b0b" font-weight="bold">send lists</text>
+  <text x="64" y="302" font-size="10.5" fill="#52514e" font-family="Menlo, Consolas, monospace">build_send_lists()</text>
+  <text x="272" y="281" font-size="11.5"><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">sdispls</tspan><tspan fill="#0b0b0b">, </tspan><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">elementsToSend</tspan></text>
+  <text x="580" y="281" font-size="11"><tspan fill="#2a78d6" font-family="Menlo, Consolas, monospace">MPI_Irecv()</tspan><tspan fill="#0b0b0b"> / </tspan><tspan fill="#2a78d6" font-family="Menlo, Consolas, monospace">MPI_Isend()</tspan></text>
+  <text x="580" y="297" font-size="11"><tspan fill="#52514e">against the graph edges</tspan></text>
+  <line x1="24" y1="328" x2="756" y2="328" stroke="#e4e3df" stroke-width="1"/>
+  <text x="28" y="340" font-size="10.5" fill="#52514e" font-style="italic">before every SpMV</text>
+  <rect x="28" y="348" width="228" height="50" rx="5" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="40" y="370" font-size="12.5" fill="#0b0b0b" font-weight="bold">halo exchange</text>
+  <text x="40" y="386" font-size="10.5" fill="#52514e" font-family="Menlo, Consolas, monospace">halo_exchange()</text>
+  <text x="272" y="365" font-size="11.5"><tspan fill="#0b0b0b">pack </tspan><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">sendBuffer</tspan><tspan fill="#0b0b0b">, receive the</tspan></text>
+  <text x="272" y="381" font-size="11.5"><tspan fill="#0b0b0b">externals into </tspan><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">x</tspan><tspan fill="#0b0b0b">, behind the own entries</tspan></text>
+  <text x="580" y="365" font-size="11"><tspan fill="#2a78d6" font-family="Menlo, Consolas, monospace">MPI_Neighbor_alltoallv()</tspan></text>
+</svg>

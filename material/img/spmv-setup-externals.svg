@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" width="780" height="300" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker>
+    <marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker>
+    <marker id="arro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97a1e"/></marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a3a29c"/></marker>
+    <marker id="arr0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9a5b"/></marker>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a5cc2"/></marker>
+    <pattern id="pad" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fcfcfb"/><line x1="0" y1="0" x2="0" y2="6" stroke="#e4e3df" stroke-width="3"/></pattern>
+  </defs>
+  <rect width="780" height="300" rx="12" fill="#fcfcfb"/>
+  <text x="28" y="32" font-size="13.5"><tspan fill="#0b0b0b" font-weight="bold">Step 1 on rank 1</tspan><tspan fill="#52514e">  —  own rows 4 … 7: </tspan><tspan fill="#52514e" font-family="Menlo, Consolas, monospace">lo = 4, hi = 8</tspan></text>
+  <text x="88" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="end" font-family="Menlo, Consolas, monospace">col</text>
+  <rect x="96" y="82" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="112" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">1</text>
+  <rect x="130" y="82" width="32" height="26" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="146" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">4</text>
+  <rect x="164" y="82" width="32" height="26" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="180" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">5</text>
+  <rect x="210" y="82" width="32" height="26" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="226" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">4</text>
+  <rect x="244" y="82" width="32" height="26" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="260" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">5</text>
+  <rect x="278" y="82" width="32" height="26" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="294" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">6</text>
+  <rect x="312" y="82" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="328" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">10</text>
+  <rect x="358" y="82" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="374" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">2</text>
+  <rect x="392" y="82" width="32" height="26" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="408" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">5</text>
+  <rect x="426" y="82" width="32" height="26" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="442" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">6</text>
+  <rect x="460" y="82" width="32" height="26" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="476" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">7</text>
+  <rect x="506" y="82" width="32" height="26" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="522" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">6</text>
+  <rect x="540" y="82" width="32" height="26" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="556" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">7</text>
+  <rect x="574" y="82" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="590" y="99.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">10</text>
+  <path d="M97,79 L97,74 L195,74 L195,79" fill="none" stroke="#52514e" stroke-width="1.2"/>
+  <text x="146" y="68" font-size="11" fill="#52514e" text-anchor="middle">row 4</text>
+  <path d="M211,79 L211,74 L343,74 L343,79" fill="none" stroke="#52514e" stroke-width="1.2"/>
+  <text x="277" y="68" font-size="11" fill="#52514e" text-anchor="middle">row 5</text>
+  <path d="M359,79 L359,74 L491,74 L491,79" fill="none" stroke="#52514e" stroke-width="1.2"/>
+  <text x="425" y="68" font-size="11" fill="#52514e" text-anchor="middle">row 6</text>
+  <path d="M507,79 L507,74 L605,74 L605,79" fill="none" stroke="#52514e" stroke-width="1.2"/>
+  <text x="556" y="68" font-size="11" fill="#52514e" text-anchor="middle">row 7</text>
+  <text x="640" y="88" font-size="11.5"><tspan fill="#2a78d6">●</tspan><tspan fill="#2a78d6"> own column</tspan></text>
+  <text x="640" y="106" font-size="11.5"><tspan fill="#d97a1e">●</tspan><tspan fill="#d97a1e"> external</tspan></text>
+  <text x="88" y="207.32" font-size="12" fill="#0b0b0b" text-anchor="end" font-family="Menlo, Consolas, monospace">list</text>
+  <text x="96" y="234" font-size="11" fill="#52514e">the externals, in the order of col</text>
+  <rect x="96" y="190" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="112" y="207.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">1</text>
+  <rect x="130" y="190" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="146" y="207.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">10</text>
+  <rect x="164" y="190" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="180" y="207.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">2</text>
+  <rect x="198" y="190" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="214" y="207.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">10</text>
+  <line x1="112" y1="109" x2="112" y2="188" stroke="#d97a1e" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="328" y1="109" x2="146" y2="188" stroke="#d97a1e" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="374" y1="109" x2="180" y2="188" stroke="#d97a1e" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="590" y1="109" x2="214" y2="188" stroke="#d97a1e" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="240" y1="203" x2="302" y2="203" stroke="#52514e" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="271" y="196" font-size="11" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">qsort()</text>
+  <text x="312" y="178" font-size="11" fill="#52514e">sorted</text>
+  <rect x="312" y="190" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="328" y="207.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">1</text>
+  <rect x="346" y="190" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="362" y="207.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">2</text>
+  <rect x="380" y="190" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="396" y="207.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">10</text>
+  <rect x="414" y="190" width="32" height="26" rx="3" fill="url(#pad)" stroke="#a3a29c" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="430" y="207.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">10</text>
+  <line x1="420" y1="211" x2="440" y2="195" stroke="#a3a29c" stroke-width="1.3"/>
+  <text x="430" y="232" font-size="10" fill="#a3a29c" text-anchor="middle">duplicate</text>
+  <line x1="456" y1="203" x2="534" y2="203" stroke="#52514e" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="495" y="196" font-size="11" fill="#52514e" text-anchor="middle">remove</text>
+  <text x="495" y="220" font-size="11" fill="#52514e" text-anchor="middle">duplicates</text>
+  <text x="544" y="178" font-size="11.5" fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">ext</text>
+  <rect x="544" y="190" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="560" y="207.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">1</text>
+  <text x="560" y="229" font-size="10" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">0</text>
+  <rect x="578" y="190" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="594" y="207.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">2</text>
+  <text x="594" y="229" font-size="10" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">1</text>
+  <rect x="612" y="190" width="32" height="26" rx="3" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.5"/>
+  <text x="628" y="207.32" font-size="12" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">10</text>
+  <text x="628" y="229" font-size="10" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">2</text>
+  <text x="544" y="252" font-size="11.5"><tspan fill="#0b0b0b" font-weight="bold" font-family="Menlo, Consolas, monospace">next = 3</tspan></text>
+  <text x="96" y="276" font-size="11.5" fill="#52514e">Sorted, ext can be searched with bsearch() in step 3; with blocks of consecutive rows, it is also grouped by owner.</text>
+</svg>

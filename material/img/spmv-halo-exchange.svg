@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" width="780" height="360" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker>
+    <marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker>
+    <marker id="arro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97a1e"/></marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a3a29c"/></marker>
+    <marker id="arr0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9a5b"/></marker>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a5cc2"/></marker>
+    <pattern id="pad" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fcfcfb"/><line x1="0" y1="0" x2="0" y2="6" stroke="#e4e3df" stroke-width="3"/></pattern>
+  </defs>
+  <rect width="780" height="360" rx="12" fill="#fcfcfb"/>
+  <text x="28" y="32" font-size="13.5"><tspan fill="#0b0b0b" font-weight="bold">halo_exchange() on rank 1</tspan><tspan fill="#52514e">  —  before every SpMV</tspan></text>
+  <rect x="28" y="64" width="100" height="270" rx="8" fill="#dcf0e3" stroke="none" stroke-width="0"/>
+  <text x="78" y="88" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">rank 0</text>
+  <rect x="652" y="64" width="100" height="270" rx="8" fill="#ece3f7" stroke="none" stroke-width="0"/>
+  <text x="702" y="88" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">rank 2</text>
+  <text x="228" y="135.68" font-size="13" fill="#0b0b0b" text-anchor="end" font-family="Menlo, Consolas, monospace">x</text>
+  <rect x="236" y="118" width="38" height="28" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="255" y="136.68" font-size="13" fill="#0b0b0b" text-anchor="middle" font-style="italic">x4</text>
+  <text x="255" y="159" font-size="10" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">0</text>
+  <rect x="276" y="118" width="38" height="28" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="295" y="136.68" font-size="13" fill="#0b0b0b" text-anchor="middle" font-style="italic">x5</text>
+  <text x="295" y="159" font-size="10" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">1</text>
+  <rect x="316" y="118" width="38" height="28" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="335" y="136.68" font-size="13" fill="#0b0b0b" text-anchor="middle" font-style="italic">x6</text>
+  <text x="335" y="159" font-size="10" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">2</text>
+  <rect x="356" y="118" width="38" height="28" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="375" y="136.68" font-size="13" fill="#0b0b0b" text-anchor="middle" font-style="italic">x7</text>
+  <text x="375" y="159" font-size="10" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">3</text>
+  <rect x="402" y="118" width="38" height="28" rx="3" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.5"/>
+  <text x="421" y="136.68" font-size="13" fill="#0b0b0b" text-anchor="middle" font-style="italic">x1</text>
+  <text x="421" y="159" font-size="10" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">4</text>
+  <rect x="442" y="118" width="38" height="28" rx="3" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.5"/>
+  <text x="461" y="136.68" font-size="13" fill="#0b0b0b" text-anchor="middle" font-style="italic">x2</text>
+  <text x="461" y="159" font-size="10" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">5</text>
+  <rect x="488" y="118" width="38" height="28" rx="3" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.5"/>
+  <text x="507" y="136.68" font-size="13" fill="#0b0b0b" text-anchor="middle" font-style="italic">x10</text>
+  <text x="507" y="159" font-size="10" fill="#52514e" text-anchor="middle" font-family="Menlo, Consolas, monospace">6</text>
+  <path d="M128,120 C200,60 411,64 441,115" fill="none" stroke="#2f9a5b" stroke-width="1.8" marker-end="url(#arr0)"/>
+  <text x="78" y="126" font-size="12" fill="#0b0b0b" text-anchor="middle" font-style="italic">x1, x2</text>
+  <text x="300" y="68" font-size="10.5" fill="#2f9a5b" font-family="Menlo, Consolas, monospace">recvCounts[0] = 2, rdispls[0] = 0</text>
+  <line x1="652" y1="132" x2="529" y2="132" stroke="#8a5cc2" stroke-width="1.8" marker-end="url(#arr2)"/>
+  <text x="702" y="136" font-size="12" fill="#0b0b0b" text-anchor="middle" font-style="italic">x10</text>
+  <text x="537" y="100" font-size="10.5" fill="#8a5cc2" font-family="Menlo, Consolas, monospace">recvCounts[1] = 1</text>
+  <text x="537" y="114" font-size="10.5" fill="#8a5cc2" font-family="Menlo, Consolas, monospace">rdispls[1] = 2</text>
+  <text x="403" y="180" font-size="10.5" fill="#52514e">received directly into</text>
+  <text x="403" y="194" font-size="10.5" fill="#52514e" font-family="Menlo, Consolas, monospace">x[nrows + rdispls[s]]</text>
+  <text x="246" y="248" font-size="12" fill="#0b0b0b" text-anchor="end" font-family="Menlo, Consolas, monospace">sendBuffer</text>
+  <rect x="276" y="256" width="38" height="28" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="295" y="274.68" font-size="13" fill="#0b0b0b" text-anchor="middle" font-style="italic">x5</text>
+  <rect x="326" y="256" width="38" height="28" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="345" y="274.68" font-size="13" fill="#0b0b0b" text-anchor="middle" font-style="italic">x4</text>
+  <rect x="366" y="256" width="38" height="28" rx="3" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="385" y="274.68" font-size="13" fill="#0b0b0b" text-anchor="middle" font-style="italic">x6</text>
+  <line x1="295" y1="164" x2="295" y2="253" stroke="#52514e" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#arr)"/>
+  <line x1="255" y1="164" x2="345" y2="253" stroke="#52514e" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#arr)"/>
+  <line x1="335" y1="164" x2="385" y2="253" stroke="#52514e" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#arr)"/>
+  <text x="268" y="316.96" font-size="11" fill="#0b0b0b" text-anchor="end" font-family="Menlo, Consolas, monospace">elementsToSend</text>
+  <rect x="276" y="300" width="38" height="22" rx="3" fill="#ffffff" stroke="#52514e" stroke-width="1.5"/>
+  <text x="295" y="314.96" font-size="11" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">1</text>
+  <rect x="326" y="300" width="38" height="22" rx="3" fill="#ffffff" stroke="#52514e" stroke-width="1.5"/>
+  <text x="345" y="314.96" font-size="11" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">0</text>
+  <rect x="366" y="300" width="38" height="22" rx="3" fill="#ffffff" stroke="#52514e" stroke-width="1.5"/>
+  <text x="385" y="314.96" font-size="11" fill="#0b0b0b" text-anchor="middle" font-family="Menlo, Consolas, monospace">2</text>
+  <text x="409" y="222" font-size="10.5" fill="#52514e">pack:</text>
+  <text x="409" y="236" font-size="10.5" fill="#52514e" font-family="Menlo, Consolas, monospace">sendBuffer[k] = x[elementsToSend[k]]</text>
+  <line x1="274" y1="270" x2="128" y2="270" stroke="#2a78d6" stroke-width="1.8" marker-end="url(#arrb)"/>
+  <text x="78" y="274" font-size="12" fill="#0b0b0b" text-anchor="middle" font-style="italic">x5</text>
+  <line x1="406" y1="270" x2="652" y2="270" stroke="#2a78d6" stroke-width="1.8" marker-end="url(#arrb)"/>
+  <text x="702" y="274" font-size="12" fill="#0b0b0b" text-anchor="middle" font-style="italic">x4, x6</text>
+  <text x="425" y="292" font-size="10.5" fill="#2a78d6" font-family="Menlo, Consolas, monospace">sendCounts {1, 2}</text>
+  <text x="425" y="306" font-size="10.5" fill="#2a78d6" font-family="Menlo, Consolas, monospace">sdispls {0, 1}</text>
+  <text x="390" y="352" font-size="11" fill="#0b0b0b" text-anchor="middle">one MPI_Neighbor_alltoallv() on the graph communicator does both</text>
+</svg>

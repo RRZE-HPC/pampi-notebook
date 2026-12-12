@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" width="780" height="320" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52514e"/>
+    </marker>
+    <pattern id="pad" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#fcfcfb"/><line x1="0" y1="0" x2="0" y2="6" stroke="#e4e3df" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="780" height="320" rx="12" fill="#fcfcfb"/>
+  <text x="20" y="30" font-size="14" fill="#0b0b0b" font-weight="bold">independent I/O: many small requests</text>
+  <rect x="40" y="50" width="66" height="28" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="73.0" y="68.5" font-size="12" fill="#0b0b0b" text-anchor="middle">rank 0</text>
+  <rect x="128" y="50" width="66" height="28" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="161.0" y="68.5" font-size="12" fill="#0b0b0b" text-anchor="middle">rank 1</text>
+  <rect x="216" y="50" width="66" height="28" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.4"/>
+  <text x="249.0" y="68.5" font-size="12" fill="#0b0b0b" text-anchor="middle">rank 2</text>
+  <rect x="304" y="50" width="66" height="28" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.4"/>
+  <text x="337.0" y="68.5" font-size="12" fill="#0b0b0b" text-anchor="middle">rank 3</text>
+  <rect x="30" y="240" width="21" height="24" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <rect x="52" y="240" width="21" height="24" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <rect x="74" y="240" width="21" height="24" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.4"/>
+  <rect x="96" y="240" width="21" height="24" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.4"/>
+  <rect x="118" y="240" width="21" height="24" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <rect x="140" y="240" width="21" height="24" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <rect x="162" y="240" width="21" height="24" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.4"/>
+  <rect x="184" y="240" width="21" height="24" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.4"/>
+  <rect x="206" y="240" width="21" height="24" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <rect x="228" y="240" width="21" height="24" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <rect x="250" y="240" width="21" height="24" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.4"/>
+  <rect x="272" y="240" width="21" height="24" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.4"/>
+  <rect x="294" y="240" width="21" height="24" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <rect x="316" y="240" width="21" height="24" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <rect x="338" y="240" width="21" height="24" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.4"/>
+  <rect x="360" y="240" width="21" height="24" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.4"/>
+  <text x="30" y="284" font-size="11.5" fill="#52514e">file: the data of the ranks is interleaved</text>
+  <line x1="73" y1="80" x2="40" y2="238" stroke="#2a78d6" stroke-width="1.1"/>
+  <line x1="161" y1="80" x2="62" y2="238" stroke="#d97a1e" stroke-width="1.1"/>
+  <line x1="249" y1="80" x2="84" y2="238" stroke="#2f9a5b" stroke-width="1.1"/>
+  <line x1="337" y1="80" x2="106" y2="238" stroke="#8a5cc2" stroke-width="1.1"/>
+  <line x1="73" y1="80" x2="128" y2="238" stroke="#2a78d6" stroke-width="1.1"/>
+  <line x1="161" y1="80" x2="150" y2="238" stroke="#d97a1e" stroke-width="1.1"/>
+  <line x1="249" y1="80" x2="172" y2="238" stroke="#2f9a5b" stroke-width="1.1"/>
+  <line x1="337" y1="80" x2="194" y2="238" stroke="#8a5cc2" stroke-width="1.1"/>
+  <line x1="73" y1="80" x2="216" y2="238" stroke="#2a78d6" stroke-width="1.1"/>
+  <line x1="161" y1="80" x2="238" y2="238" stroke="#d97a1e" stroke-width="1.1"/>
+  <line x1="249" y1="80" x2="260" y2="238" stroke="#2f9a5b" stroke-width="1.1"/>
+  <line x1="337" y1="80" x2="282" y2="238" stroke="#8a5cc2" stroke-width="1.1"/>
+  <line x1="73" y1="80" x2="304" y2="238" stroke="#2a78d6" stroke-width="1.1"/>
+  <line x1="161" y1="80" x2="326" y2="238" stroke="#d97a1e" stroke-width="1.1"/>
+  <line x1="249" y1="80" x2="348" y2="238" stroke="#2f9a5b" stroke-width="1.1"/>
+  <line x1="337" y1="80" x2="370" y2="238" stroke="#8a5cc2" stroke-width="1.1"/>
+  <text x="30" y="300" font-size="12" fill="#c8373a">16 small, scattered writes</text>
+  <text x="410" y="30" font-size="14" fill="#0b0b0b" font-weight="bold">collective I/O: two phases</text>
+  <rect x="430" y="50" width="66" height="28" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="463.0" y="68.5" font-size="12" fill="#0b0b0b" text-anchor="middle">rank 0</text>
+  <rect x="518" y="50" width="66" height="28" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <text x="551.0" y="68.5" font-size="12" fill="#0b0b0b" text-anchor="middle">rank 1</text>
+  <rect x="606" y="50" width="66" height="28" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.4"/>
+  <text x="639.0" y="68.5" font-size="12" fill="#0b0b0b" text-anchor="middle">rank 2</text>
+  <rect x="694" y="50" width="66" height="28" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.4"/>
+  <text x="727.0" y="68.5" font-size="12" fill="#0b0b0b" text-anchor="middle">rank 3</text>
+  <rect x="420" y="240" width="21" height="24" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <rect x="442" y="240" width="21" height="24" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <rect x="464" y="240" width="21" height="24" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.4"/>
+  <rect x="486" y="240" width="21" height="24" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.4"/>
+  <rect x="508" y="240" width="21" height="24" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <rect x="530" y="240" width="21" height="24" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <rect x="552" y="240" width="21" height="24" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.4"/>
+  <rect x="574" y="240" width="21" height="24" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.4"/>
+  <rect x="596" y="240" width="21" height="24" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <rect x="618" y="240" width="21" height="24" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <rect x="640" y="240" width="21" height="24" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.4"/>
+  <rect x="662" y="240" width="21" height="24" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.4"/>
+  <rect x="684" y="240" width="21" height="24" rx="2" fill="#e3edfa" stroke="#2a78d6" stroke-width="1.4"/>
+  <rect x="706" y="240" width="21" height="24" rx="2" fill="#fbe9d6" stroke="#d97a1e" stroke-width="1.4"/>
+  <rect x="728" y="240" width="21" height="24" rx="2" fill="#dcf0e3" stroke="#2f9a5b" stroke-width="1.4"/>
+  <rect x="750" y="240" width="21" height="24" rx="2" fill="#ece3f7" stroke="#8a5cc2" stroke-width="1.4"/>
+  <text x="420" y="284" font-size="11.5" fill="#52514e">file: the data of the ranks is interleaved</text>
+  <rect x="413" y="125" width="100" height="30" rx="4" fill="#f1f0ee" stroke="#0b0b0b" stroke-width="1.5"/>
+  <text x="463" y="145" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">aggregator 0</text>
+  <rect x="589" y="125" width="100" height="30" rx="4" fill="#f1f0ee" stroke="#0b0b0b" stroke-width="1.5"/>
+  <text x="639" y="145" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="bold">aggregator 1</text>
+  <line x1="463" y1="80" x2="463" y2="123" stroke="#2a78d6" stroke-width="1.2"/>
+  <line x1="463" y1="80" x2="639" y2="123" stroke="#2a78d6" stroke-width="1.2"/>
+  <line x1="551" y1="80" x2="463" y2="123" stroke="#d97a1e" stroke-width="1.2"/>
+  <line x1="551" y1="80" x2="639" y2="123" stroke="#d97a1e" stroke-width="1.2"/>
+  <line x1="639" y1="80" x2="463" y2="123" stroke="#2f9a5b" stroke-width="1.2"/>
+  <line x1="639" y1="80" x2="639" y2="123" stroke="#2f9a5b" stroke-width="1.2"/>
+  <line x1="727" y1="80" x2="463" y2="123" stroke="#8a5cc2" stroke-width="1.2"/>
+  <line x1="727" y1="80" x2="639" y2="123" stroke="#8a5cc2" stroke-width="1.2"/>
+  <text x="740" y="108" font-size="11.5" fill="#52514e" text-anchor="end">phase 1:</text>
+  <text x="740" y="122" font-size="11.5" fill="#52514e" text-anchor="end">exchange</text>
+  <path d="M463,157 L430,236 H585 Z" fill="#e4e3df" fill-opacity="0.6" stroke="#52514e" stroke-width="1"/>
+  <path d="M639,157 L606,236 H761 Z" fill="#e4e3df" fill-opacity="0.6" stroke="#52514e" stroke-width="1"/>
+  <text x="575" y="196" font-size="11.5" fill="#52514e" text-anchor="middle">phase 2:</text>
+  <text x="575" y="210" font-size="11.5" fill="#52514e" text-anchor="middle">large writes</text>
+  <text x="420" y="300" font-size="12" fill="#2f9a5b">2 large writes after a fast in-memory exchange</text>
+</svg>

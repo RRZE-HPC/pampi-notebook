@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" width="780" height="300" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52514e"/>
+    </marker>
+    <pattern id="pad" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#fcfcfb"/><line x1="0" y1="0" x2="0" y2="6" stroke="#e4e3df" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="780" height="300" rx="12" fill="#fcfcfb"/>
+  <rect x="60" y="30" width="80" height="80" rx="0" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.2"/>
+  <rect x="140" y="30" width="80" height="80" rx="0" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.2"/>
+  <rect x="220" y="30" width="80" height="80" rx="0" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.2"/>
+  <rect x="60" y="110" width="80" height="80" rx="0" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.2"/>
+  <rect x="140" y="110" width="80" height="80" rx="0" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.2"/>
+  <rect x="220" y="110" width="80" height="80" rx="0" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.2"/>
+  <rect x="60" y="190" width="80" height="80" rx="0" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.2"/>
+  <rect x="140" y="190" width="80" height="80" rx="0" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.2"/>
+  <rect x="220" y="190" width="80" height="80" rx="0" fill="#fcfcfb" stroke="#a3a29c" stroke-width="1.2"/>
+  <circle cx="100.0" cy="70.0" r="6" fill="#0b0b0b"/>
+  <line x1="128" y1="70.0" x2="152" y2="70.0" stroke="#2a78d6" stroke-width="2.5" marker-end="url(#arrb)"/>
+  <line x1="100.0" y1="42" x2="100.0" y2="18" stroke="#d97a1e" stroke-width="2.5" marker-end="url(#arro)"/>
+  <circle cx="180.0" cy="70.0" r="6" fill="#0b0b0b"/>
+  <line x1="208" y1="70.0" x2="232" y2="70.0" stroke="#2a78d6" stroke-width="2.5" marker-end="url(#arrb)"/>
+  <line x1="180.0" y1="42" x2="180.0" y2="18" stroke="#d97a1e" stroke-width="2.5" marker-end="url(#arro)"/>
+  <circle cx="260.0" cy="70.0" r="6" fill="#0b0b0b"/>
+  <line x1="288" y1="70.0" x2="312" y2="70.0" stroke="#2a78d6" stroke-width="2.5" marker-end="url(#arrb)"/>
+  <line x1="260.0" y1="42" x2="260.0" y2="18" stroke="#d97a1e" stroke-width="2.5" marker-end="url(#arro)"/>
+  <circle cx="100.0" cy="150.0" r="6" fill="#0b0b0b"/>
+  <line x1="128" y1="150.0" x2="152" y2="150.0" stroke="#2a78d6" stroke-width="2.5" marker-end="url(#arrb)"/>
+  <line x1="100.0" y1="122" x2="100.0" y2="98" stroke="#d97a1e" stroke-width="2.5" marker-end="url(#arro)"/>
+  <circle cx="180.0" cy="150.0" r="6" fill="#0b0b0b"/>
+  <line x1="208" y1="150.0" x2="232" y2="150.0" stroke="#2a78d6" stroke-width="2.5" marker-end="url(#arrb)"/>
+  <line x1="180.0" y1="122" x2="180.0" y2="98" stroke="#d97a1e" stroke-width="2.5" marker-end="url(#arro)"/>
+  <circle cx="260.0" cy="150.0" r="6" fill="#0b0b0b"/>
+  <line x1="288" y1="150.0" x2="312" y2="150.0" stroke="#2a78d6" stroke-width="2.5" marker-end="url(#arrb)"/>
+  <line x1="260.0" y1="122" x2="260.0" y2="98" stroke="#d97a1e" stroke-width="2.5" marker-end="url(#arro)"/>
+  <circle cx="100.0" cy="230.0" r="6" fill="#0b0b0b"/>
+  <line x1="128" y1="230.0" x2="152" y2="230.0" stroke="#2a78d6" stroke-width="2.5" marker-end="url(#arrb)"/>
+  <line x1="100.0" y1="202" x2="100.0" y2="178" stroke="#d97a1e" stroke-width="2.5" marker-end="url(#arro)"/>
+  <circle cx="180.0" cy="230.0" r="6" fill="#0b0b0b"/>
+  <line x1="208" y1="230.0" x2="232" y2="230.0" stroke="#2a78d6" stroke-width="2.5" marker-end="url(#arrb)"/>
+  <line x1="180.0" y1="202" x2="180.0" y2="178" stroke="#d97a1e" stroke-width="2.5" marker-end="url(#arro)"/>
+  <circle cx="260.0" cy="230.0" r="6" fill="#0b0b0b"/>
+  <line x1="288" y1="230.0" x2="312" y2="230.0" stroke="#2a78d6" stroke-width="2.5" marker-end="url(#arrb)"/>
+  <line x1="260.0" y1="202" x2="260.0" y2="178" stroke="#d97a1e" stroke-width="2.5" marker-end="url(#arro)"/>
+  <rect x="140" y="110" width="80" height="80" rx="0" fill="none" stroke="#0b0b0b" stroke-width="2.5"/>
+  <text x="156.0" y="174.0" font-size="12" fill="#0b0b0b" font-family="Menlo, Consolas, monospace">p(i, j)</text>
+  <text x="224" y="138.0" font-size="12" fill="#2a78d6" font-family="Menlo, Consolas, monospace">u(i, j)</text>
+  <text x="188.0" y="96" font-size="12" fill="#d97a1e" font-family="Menlo, Consolas, monospace">v(i, j)</text>
+  <defs><marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="arro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97a1e"/></marker><marker id="arrp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a5cc2"/></marker></defs>
+  <circle cx="359" cy="54" r="6" fill="#0b0b0b"/>
+  <text x="378" y="59" font-size="12.5" fill="#0b0b0b">pressure p: at the cell center</text>
+  <line x1="350" y1="84" x2="370" y2="84" stroke="#2a78d6" stroke-width="2.5" marker-end="url(#arrb)"/>
+  <text x="378" y="89" font-size="12.5" fill="#0b0b0b">velocity u: at the center of the right face</text>
+  <line x1="359" y1="124" x2="359" y2="104" stroke="#d97a1e" stroke-width="2.5" marker-end="url(#arro)"/>
+  <text x="378" y="119" font-size="12.5" fill="#0b0b0b">velocity v: at the center of the top face</text>
+  <text x="350" y="160" font-size="12" fill="#52514e">The pressure difference p(i+1, j) − p(i, j) acts directly</text>
+  <text x="350" y="178" font-size="12" fill="#52514e">on u(i, j), between the two pressure points: no</text>
+  <text x="350" y="196" font-size="12" fill="#52514e">checkerboard oscillations of the pressure.</text>
+  <text x="350" y="214" font-size="12" fill="#52514e"></text>
+  <text x="350" y="232" font-size="12" fill="#52514e">At a wall, u (left/right) or v (bottom/top) lies exactly</text>
+  <text x="350" y="250" font-size="12" fill="#52514e">on the boundary; the tangential component does not —</text>
+  <text x="350" y="268" font-size="12" fill="#52514e">it is set in the ghost cell by averaging, e.g.</text>
+  <text x="350" y="286" font-size="12" fill="#52514e">u(i, 0) = −u(i, 1) for a no-slip wall at the bottom.</text>
+</svg>
